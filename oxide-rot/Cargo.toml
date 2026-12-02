@@ -37,7 +37,7 @@ pki-playground = { workspace = true, optional = true }
 tokio = { workspace = true, optional = true }
 
 [dev-dependencies]
-oxide-rot = { path = "../oxide-rot", features = ["unittest"] }
+oxide-rot = { path = "../oxide-rot", default-features = false, features = ["unittest"] }
 
 [features]
 default = ["hiffy"]
