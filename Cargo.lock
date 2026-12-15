@@ -190,17 +190,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "api_identity"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "omicron-workspace-hack",
- "proc-macro2",
- "quote",
- "syn 2.0.118",
-]
-
-[[package]]
 name = "arc-swap"
 version = "1.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -635,43 +624,14 @@ dependencies = [
  "derive_more",
  "hex",
  "hkdf",
- "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-ledger",
  "omicron-workspace-hack",
  "rand 0.8.6",
  "secrecy",
  "serde",
  "serde_with",
  "sha3",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "slog",
- "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
- "thiserror 2.0.18",
- "tokio",
- "uuid",
- "vsss-rs",
- "zeroize",
-]
-
-[[package]]
-name = "bootstore"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "bytes",
- "camino",
- "chacha20poly1305",
- "ciborium",
- "derive_more",
- "hex",
- "hkdf",
- "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-workspace-hack",
- "rand 0.8.6",
- "secrecy",
- "serde",
- "serde_with",
- "sha3",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
+ "sled-hardware-types",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
  "thiserror 2.0.18",
@@ -695,19 +655,6 @@ name = "bumpalo"
 version = "3.20.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "72f5acc6cb2ba439de613abc23857ec3d78374d8ed5ac84e9d11336e87da8649"
-
-[[package]]
-name = "byte-wrapper"
-version = "0.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "86b041d2328ab2041b4e9d8f21e3b0b5b8bb61e9a23bb9171387771c314ea340"
-dependencies = [
- "base64 0.22.1",
- "hex",
- "schemars 0.8.22",
- "serde_core",
- "serde_json",
-]
 
 [[package]]
 name = "byte-wrapper"
@@ -1254,19 +1201,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "crucible-client-types"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/crucible?rev=bd9a0e2abe6b6b89aec8c85f4ee57474144ed150#bd9a0e2abe6b6b89aec8c85f4ee57474144ed150"
-dependencies = [
- "base64 0.22.1",
- "crucible-workspace-hack",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "uuid",
-]
-
-[[package]]
 name = "crucible-workspace-hack"
 version = "0.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1805,59 +1739,6 @@ dependencies = [
 
 [[package]]
 name = "dropshot"
-version = "0.17.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "803c4a57fd2a611df2ddd7069a62a565253368ee96ad4e5ac2e74e625dcf8430"
-dependencies = [
- "async-compression",
- "async-stream",
- "async-trait",
- "base64 0.22.1",
- "bytes",
- "camino",
- "chrono",
- "debug-ignore",
- "dropshot_endpoint 0.17.1",
- "form_urlencoded",
- "futures",
- "hostname 0.4.2",
- "http",
- "http-body-util",
- "hyper",
- "hyper-util",
- "indexmap 2.14.0",
- "multer",
- "openapiv3",
- "paste",
- "percent-encoding",
- "rustls",
- "rustls-pemfile",
- "schemars 0.8.22",
- "scopeguard",
- "semver",
- "serde",
- "serde_json",
- "serde_path_to_error",
- "serde_urlencoded",
- "sha1 0.11.0",
- "slog",
- "slog-async",
- "slog-bunyan",
- "slog-json",
- "slog-term",
- "thiserror 2.0.18",
- "tokio",
- "tokio-rustls",
- "tokio-util",
- "toml",
- "usdt",
- "uuid",
- "version_check",
- "waitgroup",
-]
-
-[[package]]
-name = "dropshot"
 version = "0.18.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4a9e64e150bf661306cc9fa32c25996cb37025edebcbe55e80669750aa90b703"
@@ -1870,7 +1751,7 @@ dependencies = [
  "camino",
  "chrono",
  "debug-ignore",
- "dropshot_endpoint 0.18.0",
+ "dropshot_endpoint",
  "form_urlencoded",
  "futures",
  "hostname 0.4.2",
@@ -1906,21 +1787,6 @@ dependencies = [
  "uuid",
  "version_check",
  "waitgroup",
-]
-
-[[package]]
-name = "dropshot_endpoint"
-version = "0.17.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5f176851eb52822c728ad7a1c5aea0e3c95e68d9876cfa06ae32d5018730acb4"
-dependencies = [
- "heck",
- "proc-macro2",
- "quote",
- "semver",
- "serde",
- "serde_tokenstream 0.2.3",
- "syn 2.0.118",
 ]
 
 [[package]]
@@ -2380,22 +2246,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "gfss"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "digest 0.10.7",
- "omicron-workspace-hack",
- "rand 0.9.5",
- "schemars 0.8.22",
- "secrecy",
- "serde",
- "subtle",
- "thiserror 2.0.18",
- "zeroize",
-]
-
-[[package]]
 name = "gimli"
 version = "0.32.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2566,11 +2416,11 @@ dependencies = [
  "getrandom 0.4.3",
  "os-rot",
  "p384",
- "reqwest 0.13.5",
+ "reqwest",
  "serde",
  "serde_with",
- "sled-agent-client 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "sled-agent-client",
+ "sled-agent-types-versions",
  "slog",
  "thiserror 2.0.18",
  "tokio",
@@ -3077,23 +2927,6 @@ dependencies = [
  "zerofrom",
  "zerotrie",
  "zerovec",
-]
-
-[[package]]
-name = "iddqd"
-version = "0.4.6"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8450e1521a7518a32addf0b805ffcfbc8f9c558d2ad5769f068f2aeef5a81126"
-dependencies = [
- "allocator-api2",
- "daft",
- "equivalent",
- "foldhash",
- "hashbrown 0.17.1",
- "ref-cast",
- "schemars 0.8.22",
- "serde_core",
- "serde_json",
 ]
 
 [[package]]
@@ -4022,33 +3855,33 @@ version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "anyhow",
- "api_identity 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "api_identity",
  "async-trait",
  "backoff",
  "backon",
  "camino",
  "chrono",
  "daft",
- "dropshot 0.18.0",
+ "dropshot",
  "futures",
  "hex",
  "http",
  "humantime",
- "iddqd 0.5.0",
+ "iddqd",
  "ipnetwork",
  "itertools",
  "macaddr",
  "omicron-generation-kinds",
- "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-ledger",
+ "omicron-uuid-kinds",
  "omicron-workspace-hack",
  "oxnet",
  "parse-display",
- "progenitor-client 0.16.1",
- "progenitor-extras 0.4.0",
+ "progenitor-client",
+ "progenitor-extras",
  "rand 0.9.5",
  "regress 0.10.5",
- "reqwest 0.13.5",
+ "reqwest",
  "schemars 0.8.22",
  "semver",
  "serde",
@@ -4059,55 +3892,7 @@ dependencies = [
  "strum 0.27.2",
  "thiserror 2.0.18",
  "tokio",
- "tufaceous-artifact 0.2.0",
- "uuid",
-]
-
-[[package]]
-name = "omicron-common"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "anyhow",
- "api_identity 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "async-trait",
- "backoff",
- "backon",
- "camino",
- "chrono",
- "daft",
- "dropshot 0.17.1",
- "futures",
- "hex",
- "http",
- "humantime",
- "iddqd 0.4.6",
- "ipnetwork",
- "itertools",
- "macaddr",
- "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-workspace-hack",
- "oxnet",
- "parse-display",
- "progenitor-client 0.10.0",
- "progenitor-client 0.14.0",
- "progenitor-extras 0.2.0",
- "protocol",
- "rand 0.9.5",
- "regress 0.10.5",
- "reqwest 0.13.5",
- "schemars 0.8.22",
- "semver",
- "serde",
- "serde_json",
- "serde_with",
- "slog",
- "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
- "strum 0.27.2",
- "thiserror 2.0.18",
- "tokio",
- "tufaceous-artifact 0.1.0",
+ "tufaceous-artifact",
  "uuid",
 ]
 
@@ -4138,22 +3923,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "omicron-ledger"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "async-trait",
- "camino",
- "omicron-workspace-hack",
- "serde",
- "serde_json",
- "slog",
- "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
- "thiserror 2.0.18",
- "tokio",
-]
-
-[[package]]
 name = "omicron-passwords"
 version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
@@ -4169,36 +3938,9 @@ dependencies = [
 ]
 
 [[package]]
-name = "omicron-passwords"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "argon2",
- "omicron-workspace-hack",
- "rand 0.9.5",
- "schemars 0.8.22",
- "secrecy",
- "serde",
- "serde_with",
- "thiserror 2.0.18",
-]
-
-[[package]]
 name = "omicron-uuid-kinds"
 version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
-dependencies = [
- "daft",
- "newtype-uuid",
- "newtype-uuid-macros",
- "paste",
- "schemars 0.8.22",
-]
-
-[[package]]
-name = "omicron-uuid-kinds"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
 dependencies = [
  "daft",
  "newtype-uuid",
@@ -4310,11 +4052,12 @@ dependencies = [
  "oxide-rot",
  "p384",
  "pki-playground",
+ "reqwest",
  "serde",
  "serde_with",
  "sha3",
- "sled-agent-client 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
+ "sled-agent-client",
+ "sled-agent-types-versions",
  "slog",
  "tempfile",
  "thiserror 2.0.18",
@@ -4840,54 +4583,13 @@ dependencies = [
 
 [[package]]
 name = "progenitor"
-version = "0.14.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d8ba1d77160e6d5c95bdf0792527f76bf528791093fa83015bc2908a0ba9d076"
-dependencies = [
- "progenitor-client 0.14.0",
- "progenitor-impl 0.14.0",
- "progenitor-macro 0.14.0",
-]
-
-[[package]]
-name = "progenitor"
 version = "0.16.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "34c1ae9a579ea631276daef15ee3b5c872f90860a1b54d5b6df72aa189881fc7"
 dependencies = [
- "progenitor-client 0.16.1",
- "progenitor-impl 0.16.1",
- "progenitor-macro 0.16.1",
-]
-
-[[package]]
-name = "progenitor-client"
-version = "0.10.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "296003fd74e64c77aeb2c10eae850eb543211a8557dd3b3de6f4230b5071e44b"
-dependencies = [
- "bytes",
- "futures-core",
- "percent-encoding",
- "reqwest 0.12.28",
- "serde",
- "serde_json",
- "serde_urlencoded",
-]
-
-[[package]]
-name = "progenitor-client"
-version = "0.14.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4e8a874cf25a33cac7a01b9c1de87bcfbc8aea93f3156d09dcc3bee516a78926"
-dependencies = [
- "bytes",
- "futures-core",
- "percent-encoding",
- "reqwest 0.13.5",
- "serde",
- "serde_json",
- "serde_urlencoded",
+ "progenitor-client",
+ "progenitor-impl",
+ "progenitor-macro",
 ]
 
 [[package]]
@@ -4899,22 +4601,10 @@ dependencies = [
  "bytes",
  "futures-core",
  "percent-encoding",
- "reqwest 0.13.5",
+ "reqwest",
  "serde",
  "serde_json",
  "serde_urlencoded",
-]
-
-[[package]]
-name = "progenitor-extras"
-version = "0.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "21a674beb05f5de307ba7a3a6cddeffb262ab4a7712e620112d6f53c3259f328"
-dependencies = [
- "backon",
- "http",
- "progenitor-client 0.14.0",
- "tokio",
 ]
 
 [[package]]
@@ -4925,32 +4615,10 @@ checksum = "cf70fd39ab9e9cbf6cfddcd7da96f36aed98c0ef85226d9a0b7d369f7f1f3472"
 dependencies = [
  "backon",
  "http",
- "progenitor-client 0.16.1",
- "reqwest 0.13.5",
+ "progenitor-client",
+ "reqwest",
  "slog",
  "tokio",
-]
-
-[[package]]
-name = "progenitor-impl"
-version = "0.14.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f6e349eed84b9a1a6a5dbe478d335e3df73d32a93c5eefe571c9b8cb298aab5d"
-dependencies = [
- "heck",
- "http",
- "indexmap 2.14.0",
- "openapiv3",
- "proc-macro2",
- "quote",
- "regex",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "syn 2.0.118",
- "thiserror 2.0.18",
- "typify 0.6.2",
- "unicode-ident",
 ]
 
 [[package]]
@@ -4971,26 +4639,8 @@ dependencies = [
  "serde_json",
  "syn 3.0.4",
  "thiserror 2.0.18",
- "typify 0.8.0",
+ "typify",
  "unicode-ident",
-]
-
-[[package]]
-name = "progenitor-macro"
-version = "0.14.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "efa969a1349979c5f64347f204e794781a86d738206d75672e6c9493f5910002"
-dependencies = [
- "openapiv3",
- "proc-macro2",
- "progenitor-impl 0.14.0",
- "quote",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "serde_tokenstream 0.2.3",
- "serde_yaml",
- "syn 2.0.118",
 ]
 
 [[package]]
@@ -5001,7 +4651,7 @@ checksum = "2eddb119cb80c48f5c0c03b9efa4e8b0d5419df6b65a91c7a938f29485c93255"
 dependencies = [
  "openapiv3",
  "proc-macro2",
- "progenitor-impl 0.16.1",
+ "progenitor-impl",
  "quote",
  "schemars 0.8.22",
  "serde",
@@ -5014,50 +4664,13 @@ dependencies = [
 [[package]]
 name = "propolis-api-types-versions"
 version = "0.0.0"
-source = "git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a#58ab73bde89ade637b0ca8118682ee9575da6c2a"
-dependencies = [
- "crucible-client-types 0.1.0 (git+https://github.com/oxidecomputer/crucible?rev=bd9a0e2abe6b6b89aec8c85f4ee57474144ed150)",
- "propolis_types 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a)",
- "schemars 0.8.22",
- "serde",
- "thiserror 1.0.58",
- "uuid",
-]
-
-[[package]]
-name = "propolis-api-types-versions"
-version = "0.0.0"
 source = "git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e#8cb7a6613c3451b8a99fd97379f7da1dbd62531e"
 dependencies = [
- "crucible-client-types 0.1.0 (git+https://github.com/oxidecomputer/crucible?rev=290e462c098dd0d809753b3263a19dc10ee1c8a2)",
- "propolis_types 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
+ "crucible-client-types",
+ "propolis_types",
  "schemars 0.8.22",
  "serde",
  "thiserror 1.0.58",
- "uuid",
-]
-
-[[package]]
-name = "propolis-client"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a#58ab73bde89ade637b0ca8118682ee9575da6c2a"
-dependencies = [
- "async-trait",
- "base64 0.21.7",
- "crucible-client-types 0.1.0 (git+https://github.com/oxidecomputer/crucible?rev=bd9a0e2abe6b6b89aec8c85f4ee57474144ed150)",
- "futures",
- "progenitor 0.14.0",
- "progenitor-client 0.14.0",
- "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a)",
- "rand 0.9.5",
- "reqwest 0.13.5",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "slog",
- "thiserror 1.0.58",
- "tokio",
- "tokio-tungstenite",
  "uuid",
 ]
 
@@ -5068,13 +4681,13 @@ source = "git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99f
 dependencies = [
  "async-trait",
  "base64 0.21.7",
- "crucible-client-types 0.1.0 (git+https://github.com/oxidecomputer/crucible?rev=290e462c098dd0d809753b3263a19dc10ee1c8a2)",
+ "crucible-client-types",
  "futures",
- "progenitor 0.16.1",
- "progenitor-client 0.16.1",
- "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
+ "progenitor",
+ "progenitor-client",
+ "propolis-api-types-versions",
  "rand 0.9.5",
- "reqwest 0.13.5",
+ "reqwest",
  "schemars 0.8.22",
  "serde",
  "serde_json",
@@ -5088,28 +4701,10 @@ dependencies = [
 [[package]]
 name = "propolis_api_types"
 version = "0.0.0"
-source = "git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a#58ab73bde89ade637b0ca8118682ee9575da6c2a"
-dependencies = [
- "crucible-client-types 0.1.0 (git+https://github.com/oxidecomputer/crucible?rev=bd9a0e2abe6b6b89aec8c85f4ee57474144ed150)",
- "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a)",
-]
-
-[[package]]
-name = "propolis_api_types"
-version = "0.0.0"
 source = "git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e#8cb7a6613c3451b8a99fd97379f7da1dbd62531e"
 dependencies = [
- "crucible-client-types 0.1.0 (git+https://github.com/oxidecomputer/crucible?rev=290e462c098dd0d809753b3263a19dc10ee1c8a2)",
- "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
-]
-
-[[package]]
-name = "propolis_types"
-version = "0.0.0"
-source = "git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a#58ab73bde89ade637b0ca8118682ee9575da6c2a"
-dependencies = [
- "schemars 0.8.22",
- "serde",
+ "crucible-client-types",
+ "propolis-api-types-versions",
 ]
 
 [[package]]
@@ -5138,17 +4733,6 @@ dependencies = [
  "rusty-fork",
  "tempfile",
  "unarray",
-]
-
-[[package]]
-name = "protocol"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/lldp#54b266174d4de9628bca9c97b0db176e16f12154"
-dependencies = [
- "anyhow",
- "schemars 0.8.22",
- "serde",
- "thiserror 1.0.58",
 ]
 
 [[package]]
@@ -5440,56 +5024,11 @@ dependencies = [
 
 [[package]]
 name = "regress"
-version = "0.11.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "158a764437582235e3501f683b93a0a6f8d825d04a789dbe5ed30b8799b8908a"
-dependencies = [
- "hashbrown 0.16.1",
- "memchr",
-]
-
-[[package]]
-name = "regress"
 version = "0.12.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32eef8b209c3c1c15dbad02c1f30f9539f00dc7253e0cbcdaae442a50a09d7c1"
 dependencies = [
  "memchr",
-]
-
-[[package]]
-name = "reqwest"
-version = "0.12.28"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eddd3ca559203180a307f12d114c268abf583f59b03cb906fd0b3ff8646c1147"
-dependencies = [
- "base64 0.22.1",
- "bytes",
- "futures-core",
- "futures-util",
- "http",
- "http-body",
- "http-body-util",
- "hyper",
- "hyper-util",
- "js-sys",
- "log",
- "percent-encoding",
- "pin-project-lite",
- "serde",
- "serde_json",
- "serde_urlencoded",
- "sync_wrapper",
- "tokio",
- "tokio-util",
- "tower",
- "tower-http",
- "tower-service",
- "url",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "wasm-streams 0.4.2",
- "web-sys",
 ]
 
 [[package]]
@@ -5529,7 +5068,7 @@ dependencies = [
  "url",
  "wasm-bindgen",
  "wasm-bindgen-futures",
- "wasm-streams 0.5.0",
+ "wasm-streams",
  "web-sys",
 ]
 
@@ -5727,15 +5266,6 @@ dependencies = [
  "rustls-pki-types",
  "schannel",
  "security-framework",
-]
-
-[[package]]
-name = "rustls-pemfile"
-version = "2.2.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dce314e5fee3f39953d46bb63bb8a46d40c2f8fb7cc5a3b6cab2bde9721d6e50"
-dependencies = [
- "rustls-pki-types",
 ]
 
 [[package]]
@@ -6043,16 +5573,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "serde_human_bytes"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/serde_human_bytes?branch=main#8f60acdfe7c6d9e2a01f59be920c1c2b19129322"
-dependencies = [
- "base64 0.22.1",
- "hex",
- "serde_core",
-]
-
-[[package]]
 name = "serde_json"
 version = "1.0.150"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6336,54 +5856,27 @@ source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc6
 dependencies = [
  "anyhow",
  "async-trait",
- "byte-wrapper 0.2.1",
+ "byte-wrapper",
  "chrono",
- "iddqd 0.5.0",
- "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "iddqd",
+ "omicron-common",
  "omicron-generation-kinds",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-uuid-kinds",
  "omicron-workspace-hack",
  "oxnet",
- "progenitor 0.16.1",
- "progenitor-extras 0.4.0",
- "propolis-client 0.1.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
+ "progenitor",
+ "progenitor-extras",
+ "propolis-client",
  "regress 0.10.5",
- "reqwest 0.13.5",
+ "reqwest",
  "schemars 0.8.22",
  "serde",
  "serde_json",
- "sled-agent-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "sled-agent-types",
+ "sled-agent-types-versions",
+ "sled-hardware-types",
  "slog",
- "trust-quorum-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "uuid",
-]
-
-[[package]]
-name = "sled-agent-client"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "anyhow",
- "async-trait",
- "chrono",
- "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-workspace-hack",
- "oxnet",
- "progenitor 0.14.0",
- "propolis-client 0.1.0 (git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a)",
- "regress 0.10.5",
- "reqwest 0.13.5",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "sled-agent-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "slog",
- "trust-quorum-types",
+ "trust-quorum-types-versions",
  "uuid",
 ]
 
@@ -6394,57 +5887,27 @@ source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc6
 dependencies = [
  "anyhow",
  "async-trait",
- "bootstore 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "byte-wrapper 0.2.1",
+ "bootstore",
+ "byte-wrapper",
  "camino",
  "chrono",
  "daft",
- "iddqd 0.5.0",
- "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "iddqd",
+ "omicron-common",
+ "omicron-uuid-kinds",
  "omicron-workspace-hack",
  "oxnet",
  "schemars 0.8.22",
  "serde",
  "serde_json",
- "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "sled-agent-types-versions",
+ "sled-hardware-types",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
  "strum 0.27.2",
  "swrite",
  "thiserror 2.0.18",
- "tufaceous-artifact 0.2.0",
- "uuid",
-]
-
-[[package]]
-name = "sled-agent-types"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "anyhow",
- "async-trait",
- "bootstore 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "byte-wrapper 0.1.0",
- "camino",
- "chrono",
- "daft",
- "iddqd 0.4.6",
- "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-workspace-hack",
- "oxnet",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "slog",
- "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
- "swrite",
- "thiserror 2.0.18",
- "tufaceous-artifact 0.1.0",
+ "tufaceous-artifact",
  "uuid",
 ]
 
@@ -6455,76 +5918,37 @@ source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc6
 dependencies = [
  "anyhow",
  "async-trait",
- "bootstore 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "byte-wrapper 0.2.1",
+ "bootstore",
+ "byte-wrapper",
  "camino",
  "chrono",
  "daft",
  "dpd-types",
- "iddqd 0.5.0",
+ "iddqd",
  "indent_write",
  "ipnetwork",
  "itertools",
- "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-common",
  "omicron-generation-kinds",
- "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "omicron-passwords 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-ledger",
+ "omicron-passwords",
+ "omicron-uuid-kinds",
  "omicron-workspace-hack",
  "oxnet",
- "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
- "propolis_api_types 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
+ "propolis-api-types-versions",
+ "propolis_api_types",
  "schemars 0.8.22",
  "serde",
  "serde_json",
  "serde_with",
  "sha3",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "sled-hardware-types",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
  "strum 0.27.2",
  "thiserror 2.0.18",
- "trust-quorum-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "tufaceous-artifact 0.2.0",
- "uuid",
-]
-
-[[package]]
-name = "sled-agent-types-versions"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "anyhow",
- "async-trait",
- "bootstore 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "byte-wrapper 0.1.0",
- "camino",
- "chrono",
- "daft",
- "iddqd 0.4.6",
- "indent_write",
- "ipnetwork",
- "itertools",
- "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-passwords 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-workspace-hack",
- "oxnet",
- "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a)",
- "propolis_api_types 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=58ab73bde89ade637b0ca8118682ee9575da6c2a)",
- "schemars 0.8.22",
- "serde",
- "serde_json",
- "serde_with",
- "sha3",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "slog",
- "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
- "strum 0.27.2",
- "thiserror 2.0.18",
- "trust-quorum-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "tufaceous-artifact 0.1.0",
+ "trust-quorum-types-versions",
+ "tufaceous-artifact",
  "uuid",
 ]
 
@@ -6532,19 +5956,6 @@ dependencies = [
 name = "sled-hardware-types"
 version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
-dependencies = [
- "daft",
- "omicron-workspace-hack",
- "schemars 0.8.22",
- "serde",
- "slog",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "sled-hardware-types"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
 dependencies = [
  "daft",
  "omicron-workspace-hack",
@@ -7400,53 +6811,22 @@ dependencies = [
 ]
 
 [[package]]
-name = "trust-quorum-types"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "omicron-workspace-hack",
- "trust-quorum-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
-]
-
-[[package]]
 name = "trust-quorum-types-versions"
 version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
- "byte-wrapper 0.2.1",
+ "byte-wrapper",
  "daft",
  "derive_more",
- "gfss 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "iddqd 0.5.0",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "gfss",
+ "iddqd",
+ "omicron-uuid-kinds",
  "omicron-workspace-hack",
  "rand 0.9.5",
  "schemars 0.8.22",
  "serde",
  "serde_with",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
- "slog",
- "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "trust-quorum-types-versions"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162#5fd53a9c9ff2b0e47bfef3fe842b7516877b0162"
-dependencies = [
- "byte-wrapper 0.1.0",
- "daft",
- "derive_more",
- "gfss 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "iddqd 0.4.6",
- "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
- "omicron-workspace-hack",
- "rand 0.9.5",
- "schemars 0.8.22",
- "serde",
- "serde_with",
- "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=5fd53a9c9ff2b0e47bfef3fe842b7516877b0162)",
+ "sled-hardware-types",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
  "thiserror 2.0.18",
@@ -7460,27 +6840,10 @@ checksum = "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b"
 
 [[package]]
 name = "tufaceous-artifact"
-version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/tufaceous?branch=main#db072743d0cfde918dcf981a064f225b0003b98d"
-dependencies = [
- "daft",
- "hex",
- "proptest",
- "schemars 0.8.22",
- "semver",
- "serde",
- "serde_human_bytes",
- "strum 0.26.3",
- "test-strategy",
- "thiserror 2.0.18",
-]
-
-[[package]]
-name = "tufaceous-artifact"
 version = "0.2.0"
 source = "git+https://github.com/oxidecomputer/tufaceous?rev=b77fe3e0a23f4af617a23cd16a184abc9ab5ab56#b77fe3e0a23f4af617a23cd16a184abc9ab5ab56"
 dependencies = [
- "byte-wrapper 0.2.1",
+ "byte-wrapper",
  "daft",
  "proptest",
  "schemars 0.8.22",
@@ -7541,42 +6904,12 @@ checksum = "b6f5e870be6c3b371b77fe0ee0bafb859fa4964b4404c27de1d380043c4dda20"
 
 [[package]]
 name = "typify"
-version = "0.6.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "bc0b89f47309feaeb23c4509c15c9a04234f7deccef6f96c3bfe95319819a304"
-dependencies = [
- "typify-impl 0.6.2",
- "typify-macro 0.6.2",
-]
-
-[[package]]
-name = "typify"
 version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "71187d2e983363e9a6ca884f7b061620bc6da4316902058e74bbc9d61c347696"
 dependencies = [
- "typify-impl 0.8.0",
- "typify-macro 0.8.0",
-]
-
-[[package]]
-name = "typify-impl"
-version = "0.6.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fa7b026f540b148b81043c720889dbb942b08659aa8a43f624ac4f04dbfc1861"
-dependencies = [
- "heck",
- "log",
- "proc-macro2",
- "quote",
- "regress 0.11.1",
- "schemars 0.8.22",
- "semver",
- "serde",
- "serde_json",
- "syn 2.0.118",
- "thiserror 2.0.18",
- "unicode-ident",
+ "typify-impl",
+ "typify-macro",
 ]
 
 [[package]]
@@ -7601,23 +6934,6 @@ dependencies = [
 
 [[package]]
 name = "typify-macro"
-version = "0.6.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "39ed96c57f06ae0839416b986921a98f18b220da63bbb243a8570a00c8492183"
-dependencies = [
- "proc-macro2",
- "quote",
- "schemars 0.8.22",
- "semver",
- "serde",
- "serde_json",
- "serde_tokenstream 0.2.3",
- "syn 2.0.118",
- "typify-impl 0.6.2",
-]
-
-[[package]]
-name = "typify-macro"
 version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b3a7f8d08ec85254fb8b383a6c66fe43b81f7f6b288fa71eb365f0867fc8f3a6"
@@ -7630,7 +6946,7 @@ dependencies = [
  "serde_json",
  "serde_tokenstream 0.3.0",
  "syn 3.0.4",
- "typify-impl 0.8.0",
+ "typify-impl",
 ]
 
 [[package]]
@@ -8004,19 +7320,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1f01b580c9ac74c8d8f0c0e4afb04eeef2acf145458e52c03845ee9cd23e3d12"
 dependencies = [
  "unicode-ident",
-]
-
-[[package]]
-name = "wasm-streams"
-version = "0.4.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "15053d8d85c7eccdbefef60f06769760a563c7f0a9d6902a13d35c7800b0ad65"
-dependencies = [
- "futures-util",
- "js-sys",
- "wasm-bindgen",
- "wasm-bindgen-futures",
- "web-sys",
 ]
 
 [[package]]

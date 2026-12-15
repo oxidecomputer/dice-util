@@ -617,7 +617,8 @@ async fn oxide_rot_interface(
         }
         #[cfg(feature = "sled-agent")]
         OxideRotInterface::SledAgent { addr, command } => {
-            let rot = OxideRotSledAgent::new(addr, logger);
+            let rot = OxideRotSledAgent::new(addr, logger)
+                .context("Create OxideRotSledAgent from addr: {addr}")?;
             rot_command(&rot, &command).await
         }
         #[cfg(feature = "hiffy")]

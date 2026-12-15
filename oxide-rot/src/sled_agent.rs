@@ -16,12 +16,15 @@ pub struct OxideRotSledAgent {
 }
 
 impl OxideRotSledAgent {
-    pub fn new(addr: SocketAddrV6, log: &slog::Logger) -> Self {
+    pub fn new(
+        addr: SocketAddrV6,
+        log: &slog::Logger,
+    ) -> Result<Self, OxideRotError> {
         let client = SledAgentClient::new(
             &format!("http://{addr}"),
             log.new(slog::o!("SledAgentClient" => addr.to_string())),
-        );
-        Self { client }
+        )?;
+        Ok(Self { client })
     }
 }
 
@@ -29,19 +32,24 @@ impl OxideRotSledAgent {
 impl OxideRot for OxideRotSledAgent {
     async fn get_measurement_log(&self) -> Result<Log, OxideRotError> {
         let mut log = Log::default();
-        let measurments = self
+        let measurements = self
             .client
             .rot_measurement_log(&SledAgentTypes::Rot::Oxide)
             .await?
             .into_inner();
-        for m in measurments.0 {
-            assert!(log.push(match m {
-                SledAgentTypes::Measurement::Sha3_256(d) => {
-                    Measurement::Sha3_256(d.0.into())
+        match measurements.log {
+            Some(l) => {
+                for m in l.0 {
+                    assert!(log.push(match m {
+                        SledAgentTypes::Measurement::Sha3_256(d) => {
+                            Measurement::Sha3_256(d.0.into())
+                        }
+                    }));
                 }
-            }));
+                Ok(log)
+            }
+            None => Err(OxideRotError::MissingRequiredLog),
         }
-        Ok(log)
     }
 
     async fn get_certificates(&self) -> Result<PkiPath, OxideRotError> {
@@ -66,15 +74,17 @@ impl OxideRot for OxideRotSledAgent {
             .client
             .rot_attest(
                 &SledAgentTypes::Rot::Oxide,
-                &SledAgentTypes::Nonce::N32(qdata.0),
+                &SledAgentTypes::QualifyingData::Q32(qdata.0),
             )
             .await?
             .into_inner();
-        let attestation = match attestation {
+        match attestation {
             SledAgentTypes::Attestation::Ed25519(d) => {
-                Attestation::Ed25519(d.0.into())
+                Ok(Attestation::Ed25519(d.0.into()))
             }
-        };
-        Ok(attestation)
+            SledAgentTypes::Attestation::P384(_) => {
+                Err(OxideRotError::UnsupportedSignature)
+            }
+        }
     }
 }
