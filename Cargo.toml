@@ -33,8 +33,7 @@ flagset = "0.4.7"
 getrandom = "0.4.3"
 hex.version = "0.4"
 
-# DO NOT COMMIT: these should point to some commit on helios-rot main
-helios-rot = { git = "https://github.com/oxidecomputer/helios-rot", rev = "569ec783164c40cbe3873333f127a31e4e83611d" }
+helios-rot = { git = "https://github.com/oxidecomputer/helios-rot", rev = "841ed5974e79c99146dd43da86e3a71013f8c771" }
 
 hubpack = "0.1"
 humility-core = { git =  "https://github.com/oxidecomputer/humility" , rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
