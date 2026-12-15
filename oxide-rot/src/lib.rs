@@ -50,12 +50,20 @@ pub enum OxideRotError {
     #[error(transparent)]
     QualifyingData(#[from] QualifyingDataError),
     #[cfg(feature = "sled-agent")]
+    #[error("failed to create SledAgentClient")]
+    SledAgentCreate(#[from] reqwest::Error),
+    #[cfg(feature = "sled-agent")]
     #[error(transparent)]
     SledAgent(
         #[from] sled_agent_client::Error<sled_agent_client::types::Error>,
     ),
     #[error("Required measurement log is missing")]
     MissingRequiredLog,
+    #[error(
+        "SledAgent returned an unsupported signature type, this \
+         shouldn't happen"
+    )]
+    UnsupportedSignature,
 }
 
 /// The `OxideRot` trait is implemented by types that provide access to the RoT
