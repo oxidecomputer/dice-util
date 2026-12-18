@@ -50,7 +50,7 @@ rats-corim = { git = "https://github.com/oxidecomputer/rats-corim", rev = "1493d
 reqwest = { version = "0.13.5", default-features = false }
 ron = "0.8"
 rpassword = "7.5.4"
-rsa = "0.9.8"
+rsa = "0.10.0"
 salty = { version = "0.3", default-features = false }
 serde = { version = "1.0.228", default-features = false }
 serde-big-array = "0.5.1"
