@@ -37,7 +37,7 @@ helios-rot = { git = "https://github.com/oxidecomputer/helios-rot", rev = "841ed
 
 hubpack = "0.1"
 humility-core = { git =  "https://github.com/oxidecomputer/humility" , rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
-humility-hiffy = { git =  "https://github.com/oxidecomputer/humility" , rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
+humility-hiffy = { git =  "https://github.com/oxidecomputer/humility" , rev = "5c0dc256a5ebb3a291d50ab9eb00356f79cd123d" }
 humility-idol = { git =  "https://github.com/oxidecomputer/humility", rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
 humility-probes-core = { git =  "https://github.com/oxidecomputer/humility", rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
 knus = "3.4.0"
