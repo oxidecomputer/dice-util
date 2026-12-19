@@ -59,7 +59,7 @@ serde_with = { version = "3.21.0", default-features = false }
 serialport = { git = "https://github.com/jgallagher/serialport-rs", branch = "illumos-support" }
 sha2 = "0.10.9"
 sha3 = { version = "0.10.8", default-features = false }
-sled-agent-client = { git = "https://github.com/oxidecomputer/omicron", rev = "08a7d2410a30fe11cddc68d899304e12c0980d53" }
+sled-agent-client = { git = "https://github.com/oxidecomputer/omicron", rev = "893aae48272fe8e2cf1516705a513f7d23f2e50d" }
 sled-agent-types-versions = { git = "https://github.com/oxidecomputer/omicron", rev = "08a7d2410a30fe11cddc68d899304e12c0980d53" }
 slog = { version = "2.8.2", default-features = false }
 slog-async = "2.8.0"
