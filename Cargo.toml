@@ -39,7 +39,7 @@ hubpack = "0.1"
 humility-core = { git =  "https://github.com/oxidecomputer/humility" , rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
 humility-hiffy = { git =  "https://github.com/oxidecomputer/humility" , rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
 humility-idol = { git =  "https://github.com/oxidecomputer/humility", rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
-humility-probes-core = { git =  "https://github.com/oxidecomputer/humility", rev = "b81887f03c42aa1219abbd83a83783791f7622c6" }
+humility-probes-core = { git =  "https://github.com/oxidecomputer/humility", rev = "5c0dc256a5ebb3a291d50ab9eb00356f79cd123d" }
 knus = "3.4.0"
 libipcc = { git = "https://github.com/oxidecomputer/ipcc-rs", rev = "91f8c989f1cdc29c56720ab7663afdcaf5a96b72" }
 log = { version = "0.4.33", features = ["std"] }
