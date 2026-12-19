@@ -2617,11 +2617,63 @@ checksum = "15cdd26707701c53297e2fa6afb323d55fbc1d0810c3aec078ae3ef0424c3c15"
 [[package]]
 name = "humility-arch-arm"
 version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d#5c0dc256a5ebb3a291d50ab9eb00356f79cd123d"
+dependencies = [
+ "capstone",
+ "num-derive",
+ "num-traits",
+]
+
+[[package]]
+name = "humility-arch-arm"
+version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6#b81887f03c42aa1219abbd83a83783791f7622c6"
 dependencies = [
  "capstone",
  "num-derive",
  "num-traits",
+]
+
+[[package]]
+name = "humility-core"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d#5c0dc256a5ebb3a291d50ab9eb00356f79cd123d"
+dependencies = [
+ "addr2line 0.26.1",
+ "anyhow",
+ "auto_impl",
+ "bitfield",
+ "capstone",
+ "clap",
+ "datamap",
+ "gimli 0.33.0",
+ "goblin",
+ "hubpack",
+ "hubtools",
+ "humility-arch-arm 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d)",
+ "humility-log 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d)",
+ "humility_load_derive 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d)",
+ "humpty",
+ "idol",
+ "indexmap 2.14.0",
+ "indicatif",
+ "measurement-token",
+ "multimap",
+ "num-derive",
+ "num-traits",
+ "parse_int",
+ "rayon",
+ "regex",
+ "ron 0.12.2",
+ "rustc-demangle",
+ "scroll",
+ "serde",
+ "serde_json",
+ "strsim",
+ "thiserror 2.0.18",
+ "toml",
+ "zerocopy",
+ "zip",
 ]
 
 [[package]]
@@ -2640,9 +2692,9 @@ dependencies = [
  "goblin",
  "hubpack",
  "hubtools",
- "humility-arch-arm",
- "humility-log",
- "humility_load_derive",
+ "humility-arch-arm 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
+ "humility-log 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
+ "humility_load_derive 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
  "humpty",
  "idol",
  "indexmap 2.14.0",
@@ -2672,7 +2724,7 @@ version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6#b81887f03c42aa1219abbd83a83783791f7622c6"
 dependencies = [
  "anyhow",
- "humility-core",
+ "humility-core 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
  "indexmap 2.14.0",
  "nprpc",
  "zerocopy",
@@ -2685,9 +2737,9 @@ source = "git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219ab
 dependencies = [
  "anyhow",
  "hif",
- "humility-core",
+ "humility-core 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
  "humility-doppel",
- "humility-idol",
+ "humility-idol 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
  "idol",
  "postcard 0.7.3",
  "strum 0.28.0",
@@ -2699,15 +2751,38 @@ dependencies = [
 [[package]]
 name = "humility-idol"
 version = "0.1.0"
-source = "git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6#b81887f03c42aa1219abbd83a83783791f7622c6"
+source = "git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d#5c0dc256a5ebb3a291d50ab9eb00356f79cd123d"
 dependencies = [
  "anyhow",
  "hubpack",
- "humility-core",
+ "humility-core 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d)",
  "idol",
  "parse_int",
  "serde",
  "thiserror 2.0.18",
+]
+
+[[package]]
+name = "humility-idol"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6#b81887f03c42aa1219abbd83a83783791f7622c6"
+dependencies = [
+ "anyhow",
+ "hubpack",
+ "humility-core 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
+ "idol",
+ "parse_int",
+ "serde",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "humility-log"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d#5c0dc256a5ebb3a291d50ab9eb00356f79cd123d"
+dependencies = [
+ "colored",
+ "slog",
 ]
 
 [[package]]
@@ -2725,8 +2800,8 @@ version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6#b81887f03c42aa1219abbd83a83783791f7622c6"
 dependencies = [
  "anyhow",
- "humility-arch-arm",
- "humility-core",
+ "humility-arch-arm 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
+ "humility-core 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
  "humpty",
  "indicatif",
  "measurement-token",
@@ -2736,6 +2811,16 @@ dependencies = [
  "parse_int",
  "probe-rs",
  "thiserror 2.0.18",
+]
+
+[[package]]
+name = "humility_load_derive"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d#5c0dc256a5ebb3a291d50ab9eb00356f79cd123d"
+dependencies = [
+ "proc-macro2",
+ "quote",
+ "syn 2.0.118",
 ]
 
 [[package]]
@@ -4066,9 +4151,9 @@ dependencies = [
  "der",
  "ed25519-dalek",
  "hubpack",
- "humility-core",
+ "humility-core 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=b81887f03c42aa1219abbd83a83783791f7622c6)",
  "humility-hiffy",
- "humility-idol",
+ "humility-idol 0.1.0 (git+https://github.com/oxidecomputer/humility?rev=5c0dc256a5ebb3a291d50ab9eb00356f79cd123d)",
  "humility-probes-core",
  "libipcc",
  "oxide-rot",
