@@ -321,7 +321,7 @@ dependencies = [
  "salty",
  "serde",
  "serde_with",
- "sha3",
+ "sha3 0.12.0",
  "static_assertions",
  "thiserror 2.0.18",
 ]
@@ -630,7 +630,7 @@ dependencies = [
  "secrecy",
  "serde",
  "serde_with",
- "sha3",
+ "sha3 0.10.8",
  "sled-hardware-types",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
@@ -1576,7 +1576,7 @@ dependencies = [
  "rpassword",
  "serde_json",
  "serialport 4.2.1-alpha.0",
- "sha3",
+ "sha3 0.12.0",
  "string-error",
  "tempfile",
  "x509-cert",
@@ -1636,7 +1636,7 @@ dependencies = [
  "serde",
  "serde_with",
  "sha2 0.10.9",
- "sha3",
+ "sha3 0.12.0",
  "thiserror 2.0.18",
  "tokio",
  "x509-cert",
@@ -3247,6 +3247,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "keccak"
+version = "0.2.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d8f198d1db720e4940b5a493201d199d9f24f568f8f746bd13706243a2f71598"
+dependencies = [
+ "cfg-if",
+ "cpufeatures 0.3.0",
+]
+
+[[package]]
 name = "knus"
 version = "3.4.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4077,7 +4087,7 @@ dependencies = [
  "reqwest",
  "serde",
  "serde_with",
- "sha3",
+ "sha3 0.12.0",
  "sled-agent-client",
  "sled-agent-types-versions",
  "slog",
@@ -4393,7 +4403,7 @@ dependencies = [
  "rsa",
  "sha1 0.10.6",
  "sha2 0.10.9",
- "sha3",
+ "sha3 0.10.8",
  "signature",
  "spki",
  "x509-cert",
@@ -5841,7 +5851,18 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "75872d278a8f37ef87fa0ddbda7802605cb18344497949862c0d4dcb291eba60"
 dependencies = [
  "digest 0.10.7",
- "keccak",
+ "keccak 0.1.6",
+]
+
+[[package]]
+name = "sha3"
+version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bc9bad02c26382724b2d2692c6f179285e4b54eeecd7968f52a50059c3c11759"
+dependencies = [
+ "digest 0.11.3",
+ "keccak 0.2.2",
+ "sponge-cursor",
 ]
 
 [[package]]
@@ -6002,7 +6023,7 @@ dependencies = [
  "serde",
  "serde_json",
  "serde_with",
- "sha3",
+ "sha3 0.10.8",
  "sled-hardware-types",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
@@ -6206,6 +6227,12 @@ dependencies = [
  "base64ct",
  "der",
 ]
+
+[[package]]
+name = "sponge-cursor"
+version = "0.1.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3a0219bd7d979d58245a4f41f695e1ac9f8befdffadd7f61f1bae9e39abc6620"
 
 [[package]]
 name = "stable_deref_trait"
@@ -6444,7 +6471,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix 1.1.4",
  "windows-sys 0.61.2",
@@ -7225,7 +7252,7 @@ dependencies = [
  "pem-rfc7468 1.0.0",
  "rats-corim",
  "serde_json",
- "sha3",
+ "sha3 0.12.0",
  "slog",
  "slog-async",
  "slog-envlogger",
