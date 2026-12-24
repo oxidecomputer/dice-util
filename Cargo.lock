@@ -190,6 +190,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "api_identity"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "omicron-workspace-hack",
+ "proc-macro2",
+ "quote",
+ "syn 2.0.118",
+]
+
+[[package]]
 name = "arc-swap"
 version = "1.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -624,14 +635,43 @@ dependencies = [
  "derive_more",
  "hex",
  "hkdf",
- "omicron-ledger",
+ "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "omicron-workspace-hack",
  "rand 0.8.6",
  "secrecy",
  "serde",
  "serde_with",
  "sha3",
- "sled-hardware-types",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "slog",
+ "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
+ "thiserror 2.0.18",
+ "tokio",
+ "uuid",
+ "vsss-rs",
+ "zeroize",
+]
+
+[[package]]
+name = "bootstore"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "bytes",
+ "camino",
+ "chacha20poly1305",
+ "ciborium",
+ "derive_more",
+ "hex",
+ "hkdf",
+ "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-workspace-hack",
+ "rand 0.8.6",
+ "secrecy",
+ "serde",
+ "serde_with",
+ "sha3",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
  "thiserror 2.0.18",
@@ -1727,9 +1767,31 @@ dependencies = [
 [[package]]
 name = "dpd-types"
 version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/dendrite?rev=01ff703036abfa02e12344d0bc446231fa8cc998#01ff703036abfa02e12344d0bc446231fa8cc998"
+dependencies = [
+ "dpd-types-versions 0.1.0 (git+https://github.com/oxidecomputer/dendrite?rev=01ff703036abfa02e12344d0bc446231fa8cc998)",
+]
+
+[[package]]
+name = "dpd-types"
+version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/dendrite?rev=84867e9596d0d95f044c46da80ef3217cfca3b2c#84867e9596d0d95f044c46da80ef3217cfca3b2c"
 dependencies = [
- "dpd-types-versions",
+ "dpd-types-versions 0.1.0 (git+https://github.com/oxidecomputer/dendrite?rev=84867e9596d0d95f044c46da80ef3217cfca3b2c)",
+]
+
+[[package]]
+name = "dpd-types-versions"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/dendrite?rev=01ff703036abfa02e12344d0bc446231fa8cc998#01ff703036abfa02e12344d0bc446231fa8cc998"
+dependencies = [
+ "chrono",
+ "oxnet",
+ "rand 0.9.5",
+ "schemars 0.8.22",
+ "serde",
+ "thiserror 2.0.18",
+ "uuid",
 ]
 
 [[package]]
@@ -2255,6 +2317,22 @@ dependencies = [
 ]
 
 [[package]]
+name = "gfss"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "digest 0.10.7",
+ "omicron-workspace-hack",
+ "rand 0.9.5",
+ "schemars 0.8.22",
+ "secrecy",
+ "serde",
+ "subtle",
+ "thiserror 2.0.18",
+ "zeroize",
+]
+
+[[package]]
 name = "gimli"
 version = "0.32.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2428,8 +2506,8 @@ dependencies = [
  "reqwest",
  "serde",
  "serde_with",
- "sled-agent-client",
- "sled-agent-types-versions",
+ "sled-agent-client 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "slog",
  "thiserror 2.0.18",
  "tokio",
@@ -3877,7 +3955,7 @@ version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
 dependencies = [
  "anyhow",
- "api_identity",
+ "api_identity 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "async-trait",
  "backoff",
  "backon",
@@ -3893,9 +3971,56 @@ dependencies = [
  "ipnetwork",
  "itertools",
  "macaddr",
- "omicron-generation-kinds",
- "omicron-ledger",
- "omicron-uuid-kinds",
+ "omicron-generation-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-workspace-hack",
+ "oxnet",
+ "parse-display",
+ "progenitor-client",
+ "progenitor-extras",
+ "rand 0.9.5",
+ "regress 0.10.5",
+ "reqwest",
+ "schemars 0.8.22",
+ "semver",
+ "serde",
+ "serde_json",
+ "serde_with",
+ "slog",
+ "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
+ "strum 0.27.2",
+ "thiserror 2.0.18",
+ "tokio",
+ "tufaceous-artifact",
+ "uuid",
+]
+
+[[package]]
+name = "omicron-common"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "anyhow",
+ "api_identity 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "async-trait",
+ "backoff",
+ "backon",
+ "camino",
+ "chrono",
+ "daft",
+ "dropshot",
+ "futures",
+ "hex",
+ "http",
+ "humantime",
+ "iddqd",
+ "ipnetwork",
+ "itertools",
+ "macaddr",
+ "omicron-generation-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
  "omicron-workspace-hack",
  "oxnet",
  "parse-display",
@@ -3928,9 +4053,35 @@ dependencies = [
 ]
 
 [[package]]
+name = "omicron-generation-kinds"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "oxide-generation",
+ "oxide-generation-macros",
+]
+
+[[package]]
 name = "omicron-ledger"
 version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
+dependencies = [
+ "async-trait",
+ "atomicwrites",
+ "camino",
+ "omicron-workspace-hack",
+ "serde",
+ "serde_json",
+ "slog",
+ "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
+ "thiserror 2.0.18",
+ "tokio",
+]
+
+[[package]]
+name = "omicron-ledger"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
 dependencies = [
  "async-trait",
  "atomicwrites",
@@ -3960,9 +4111,36 @@ dependencies = [
 ]
 
 [[package]]
+name = "omicron-passwords"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "argon2",
+ "omicron-workspace-hack",
+ "rand 0.9.5",
+ "schemars 0.8.22",
+ "secrecy",
+ "serde",
+ "serde_with",
+ "thiserror 2.0.18",
+]
+
+[[package]]
 name = "omicron-uuid-kinds"
 version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
+dependencies = [
+ "daft",
+ "newtype-uuid",
+ "newtype-uuid-macros",
+ "paste",
+ "schemars 0.8.22",
+]
+
+[[package]]
+name = "omicron-uuid-kinds"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
 dependencies = [
  "daft",
  "newtype-uuid",
@@ -4078,8 +4256,8 @@ dependencies = [
  "serde",
  "serde_with",
  "sha3",
- "sled-agent-client",
- "sled-agent-types-versions",
+ "sled-agent-client 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "slog",
  "tempfile",
  "thiserror 2.0.18",
@@ -4728,7 +4906,20 @@ version = "0.0.0"
 source = "git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e#8cb7a6613c3451b8a99fd97379f7da1dbd62531e"
 dependencies = [
  "crucible-client-types",
- "propolis_types",
+ "propolis_types 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
+ "schemars 0.8.22",
+ "serde",
+ "thiserror 1.0.58",
+ "uuid",
+]
+
+[[package]]
+name = "propolis-api-types-versions"
+version = "0.0.0"
+source = "git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1#f6518d92a2497059a17764986cafbf3cb59250c1"
+dependencies = [
+ "crucible-client-types",
+ "propolis_types 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1)",
  "schemars 0.8.22",
  "serde",
  "thiserror 1.0.58",
@@ -4746,7 +4937,31 @@ dependencies = [
  "futures",
  "progenitor",
  "progenitor-client",
- "propolis-api-types-versions",
+ "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
+ "rand 0.9.5",
+ "reqwest",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "slog",
+ "thiserror 1.0.58",
+ "tokio",
+ "tokio-tungstenite",
+ "uuid",
+]
+
+[[package]]
+name = "propolis-client"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1#f6518d92a2497059a17764986cafbf3cb59250c1"
+dependencies = [
+ "async-trait",
+ "base64 0.21.7",
+ "crucible-client-types",
+ "futures",
+ "progenitor",
+ "progenitor-client",
+ "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1)",
  "rand 0.9.5",
  "reqwest",
  "schemars 0.8.22",
@@ -4765,13 +4980,31 @@ version = "0.0.0"
 source = "git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e#8cb7a6613c3451b8a99fd97379f7da1dbd62531e"
 dependencies = [
  "crucible-client-types",
- "propolis-api-types-versions",
+ "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
+]
+
+[[package]]
+name = "propolis_api_types"
+version = "0.0.0"
+source = "git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1#f6518d92a2497059a17764986cafbf3cb59250c1"
+dependencies = [
+ "crucible-client-types",
+ "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1)",
 ]
 
 [[package]]
 name = "propolis_types"
 version = "0.0.0"
 source = "git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e#8cb7a6613c3451b8a99fd97379f7da1dbd62531e"
+dependencies = [
+ "schemars 0.8.22",
+ "serde",
+]
+
+[[package]]
+name = "propolis_types"
+version = "0.0.0"
+source = "git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1#f6518d92a2497059a17764986cafbf3cb59250c1"
 dependencies = [
  "schemars 0.8.22",
  "serde",
@@ -5920,24 +6153,55 @@ dependencies = [
  "byte-wrapper",
  "chrono",
  "iddqd",
- "omicron-common",
- "omicron-generation-kinds",
- "omicron-uuid-kinds",
+ "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-generation-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "omicron-workspace-hack",
  "oxnet",
  "progenitor",
  "progenitor-extras",
- "propolis-client",
+ "propolis-client 0.1.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
  "regress 0.10.5",
  "reqwest",
  "schemars 0.8.22",
  "serde",
  "serde_json",
- "sled-agent-types",
- "sled-agent-types-versions",
- "sled-hardware-types",
+ "sled-agent-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "slog",
- "trust-quorum-types-versions",
+ "trust-quorum-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "uuid",
+]
+
+[[package]]
+name = "sled-agent-client"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "anyhow",
+ "async-trait",
+ "byte-wrapper",
+ "chrono",
+ "iddqd",
+ "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-generation-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-workspace-hack",
+ "oxnet",
+ "progenitor",
+ "progenitor-extras",
+ "propolis-client 0.1.0 (git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1)",
+ "regress 0.10.5",
+ "reqwest",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "sled-agent-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "slog",
+ "trust-quorum-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
  "uuid",
 ]
 
@@ -5948,21 +6212,52 @@ source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc6
 dependencies = [
  "anyhow",
  "async-trait",
- "bootstore",
+ "bootstore 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "byte-wrapper",
  "camino",
  "chrono",
  "daft",
  "iddqd",
- "omicron-common",
- "omicron-uuid-kinds",
+ "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "omicron-workspace-hack",
  "oxnet",
  "schemars 0.8.22",
  "serde",
  "serde_json",
- "sled-agent-types-versions",
- "sled-hardware-types",
+ "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "slog",
+ "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
+ "strum 0.27.2",
+ "swrite",
+ "thiserror 2.0.18",
+ "tufaceous-artifact",
+ "uuid",
+]
+
+[[package]]
+name = "sled-agent-types"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "anyhow",
+ "async-trait",
+ "bootstore 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "byte-wrapper",
+ "camino",
+ "chrono",
+ "daft",
+ "iddqd",
+ "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-workspace-hack",
+ "oxnet",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "sled-agent-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
  "strum 0.27.2",
@@ -5979,36 +6274,77 @@ source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc6
 dependencies = [
  "anyhow",
  "async-trait",
- "bootstore",
+ "bootstore 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "byte-wrapper",
  "camino",
  "chrono",
  "daft",
- "dpd-types",
+ "dpd-types 0.1.0 (git+https://github.com/oxidecomputer/dendrite?rev=84867e9596d0d95f044c46da80ef3217cfca3b2c)",
  "iddqd",
  "indent_write",
  "ipnetwork",
  "itertools",
- "omicron-common",
- "omicron-generation-kinds",
- "omicron-ledger",
- "omicron-passwords",
- "omicron-uuid-kinds",
+ "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-generation-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-passwords 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "omicron-workspace-hack",
  "oxnet",
- "propolis-api-types-versions",
- "propolis_api_types",
+ "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
+ "propolis_api_types 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=8cb7a6613c3451b8a99fd97379f7da1dbd62531e)",
  "schemars 0.8.22",
  "serde",
  "serde_json",
  "serde_with",
  "sha3",
- "sled-hardware-types",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
  "strum 0.27.2",
  "thiserror 2.0.18",
- "trust-quorum-types-versions",
+ "trust-quorum-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "tufaceous-artifact",
+ "uuid",
+]
+
+[[package]]
+name = "sled-agent-types-versions"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "anyhow",
+ "async-trait",
+ "bootstore 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "byte-wrapper",
+ "camino",
+ "chrono",
+ "daft",
+ "dpd-types 0.1.0 (git+https://github.com/oxidecomputer/dendrite?rev=01ff703036abfa02e12344d0bc446231fa8cc998)",
+ "iddqd",
+ "indent_write",
+ "ipnetwork",
+ "itertools",
+ "omicron-common 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-generation-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-ledger 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-passwords 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-workspace-hack",
+ "oxnet",
+ "propolis-api-types-versions 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1)",
+ "propolis_api_types 0.0.0 (git+https://github.com/oxidecomputer/propolis?rev=f6518d92a2497059a17764986cafbf3cb59250c1)",
+ "schemars 0.8.22",
+ "serde",
+ "serde_json",
+ "serde_with",
+ "sha3",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "slog",
+ "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
+ "strum 0.27.2",
+ "thiserror 2.0.18",
+ "trust-quorum-types-versions 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
  "tufaceous-artifact",
  "uuid",
 ]
@@ -6017,6 +6353,19 @@ dependencies = [
 name = "sled-hardware-types"
 version = "0.1.0"
 source = "git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53#08a7d2410a30fe11cddc68d899304e12c0980d53"
+dependencies = [
+ "daft",
+ "omicron-workspace-hack",
+ "schemars 0.8.22",
+ "serde",
+ "slog",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "sled-hardware-types"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
 dependencies = [
  "daft",
  "omicron-workspace-hack",
@@ -6879,15 +7228,37 @@ dependencies = [
  "byte-wrapper",
  "daft",
  "derive_more",
- "gfss",
+ "gfss 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "iddqd",
- "omicron-uuid-kinds",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
  "omicron-workspace-hack",
  "rand 0.9.5",
  "schemars 0.8.22",
  "serde",
  "serde_with",
- "sled-hardware-types",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=08a7d2410a30fe11cddc68d899304e12c0980d53)",
+ "slog",
+ "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
+ "thiserror 2.0.18",
+]
+
+[[package]]
+name = "trust-quorum-types-versions"
+version = "0.1.0"
+source = "git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30#13351f56a41ce0d6c6f76dc68d9eb5add02aac30"
+dependencies = [
+ "byte-wrapper",
+ "daft",
+ "derive_more",
+ "gfss 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "iddqd",
+ "omicron-uuid-kinds 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
+ "omicron-workspace-hack",
+ "rand 0.9.5",
+ "schemars 0.8.22",
+ "serde",
+ "serde_with",
+ "sled-hardware-types 0.1.0 (git+https://github.com/oxidecomputer/omicron?rev=13351f56a41ce0d6c6f76dc68d9eb5add02aac30)",
  "slog",
  "slog-error-chain 0.1.0 (git+https://github.com/oxidecomputer/slog-error-chain?branch=main)",
  "thiserror 2.0.18",
